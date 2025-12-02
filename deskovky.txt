@@ -1,0 +1,4 @@
+UNO;ano;3
+BANG;ne;1
+Prší;ano;2
+Ubongo;ne;2
